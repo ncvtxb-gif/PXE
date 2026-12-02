@@ -1,0 +1,30 @@
+# Local credentials and environment values
+[Ss][Ss][Hh].txt
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+
+# VM disks, firmware state and exported appliances
+*.vmdk
+*.qcow2
+*.raw
+*.img
+*.iso
+*.ova
+*.ovf
+*.nvram
+*.vswp
+*.vmem
+*.vmss
+*.vmsn
+*.lck
+
+# Local tool configuration and OS artifacts
+.codex/
+.gemini/
+.DS_Store
+Thumbs.db
